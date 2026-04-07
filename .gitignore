@@ -1,0 +1,35 @@
+# 🔹 Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# 🔹 Virtual environment
+venv/
+env/
+
+# 🔹 IDE files
+.idea/
+.vscode/
+
+# 🔹 Logs & reports (generated files)
+Logs/
+Reports/
+ScreenShots/
+
+# 🔹 Test outputs / temp files
+*.log
+*.tmp
+
+# 🔹 OS files
+.DS_Store
+Thumbs.db
+
+# 🔹 Pytest cache
+.pytest_cache/
+
+# 🔹 Coverage reports
+htmlcov/
+.coverage
+
+# 🔹 Environment variables
+.env
